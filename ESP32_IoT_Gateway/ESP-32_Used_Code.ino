@@ -1,6 +1,6 @@
-#define BLYNK_TEMPLATE_ID "TMPL3xDmxHGNe"
+#define BLYNK_TEMPLATE_ID "TMPLATE"
 #define BLYNK_TEMPLATE_NAME "Smart Disaster System"
-#define BLYNK_AUTH_TOKEN "dteePNddIecmgxWhFB5klm4rz1LR9ff9"
+#define BLYNK_AUTH_TOKEN "TOKEN"
 
 // =====================================================
 
