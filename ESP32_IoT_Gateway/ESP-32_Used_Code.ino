@@ -11,8 +11,8 @@
 // WIFI DETAILS
 // =====================================================
 
-char ssid[] = "Holla POCO M4 5G";
-char pass[] = "Holla@4177";
+char ssid[] = "";
+char pass[] = "";
 
 // =====================================================
 // UART COMMUNICATION
